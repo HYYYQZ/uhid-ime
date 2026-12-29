@@ -1,0 +1,6 @@
+id=uhid_ime
+name=UHID 键盘输入法自动切换
+version=1.0.0
+versionCode=1
+author=HYYYQZ
+description=接入 UHID 字母键盘使用 Gboard，断开后使用讯飞小米版。可编辑 config.conf。
